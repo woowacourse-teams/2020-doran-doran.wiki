@@ -27,7 +27,9 @@
 ❗️ 시중에 설명되는 Git-Flow 관련 자료들에는 위의 3가지 브랜치 외에도 `release`, `hotfix`  브랜치가 존재하는데, 현재 저희 팀의 개발 단계에서는 필요하지 않다고 판단해 제거했습니다.
 
 <br>
-저희 팀은 `깃허브에 등록한 Issue 단위`로 feature를 땁니다.
+저희 팀은 깃허브에 등록한 Issue 단위로 feature를 땁니다.
+
+
 
 ![image](https://user-images.githubusercontent.com/19922698/87237666-308b4b00-c434-11ea-9c24-0ba444b6c8a0.png)
 
