@@ -39,7 +39,12 @@ this.$~~
 
 ```javascript
 // in KAKAOMAP.install of kakao-map.js
+const privateMethod = () => {
+    /* logic */
+}
+
 Vue.prototype.$myMethod = (parameter) => {
+    privateMethod();
     /* logic */
 }
 ```
