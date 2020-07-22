@@ -74,7 +74,7 @@ Languages & Frameworks > JavaScript > Prettier 의 Prettier package 경로를 gl
 
 ![image](https://user-images.githubusercontent.com/35886730/88161167-9b196380-cc4a-11ea-9c11-9b212f1a9259.png)
 
-prettier를 저장해주고 싶은 파일에 들어가 command+option+shift+p 를 누르면 코드가 prettier 설정한 대로 예쁘게 리포맷됩니다!
+prettier를 설정해주고 싶은 파일에 들어가 command+option+shift+p 를 누르면 코드가 prettier 설정한 대로 예쁘게 리포맷됩니다!
 
 ### 참고 사이트
 
