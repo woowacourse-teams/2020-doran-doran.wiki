@@ -63,7 +63,7 @@ java -jar [jar파일] &
 ## 5. Nginx를 설치한다.
 
 ```java
-sudo apt-get install ngix     //nginx 설치 명령어
+sudo apt-get install nginx     //nginx 설치 명령어
 
 nginx -v                      //설치된 nginx의 버전을 확인한다.
 
