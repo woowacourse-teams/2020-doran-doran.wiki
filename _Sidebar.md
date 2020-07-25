@@ -5,3 +5,6 @@
 ## 🎡 개발
 * [Vue 커스텀 플러그인 사용법](https://github.com/woowacourse-teams/2020-doran-doran/wiki/KakaoMap-plugin---Vue.js-Custom-Plugin)
 * [Nginx를 이용한 배포](https://github.com/woowacourse-teams/2020-doran-doran/wiki/Nginx%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%B0%B0%ED%8F%AC)
+
+## 🎨 트러블슈팅
+* [JPA 테스트 시 LazyInitializationException 문제]()
