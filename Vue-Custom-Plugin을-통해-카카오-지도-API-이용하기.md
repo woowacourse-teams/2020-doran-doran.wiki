@@ -1,6 +1,6 @@
-[1. 카카오 지도 API 사용하기](https://github.com/woowacourse-teams/2020-doran-doran/wiki/Vue-Custom-Plugin%EC%9D%84-%ED%86%B5%ED%95%B4-%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-API-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0/_edit#%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-api-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)  
-[2. Vue Custom Plugin 도입하기](https://github.com/woowacourse-teams/2020-doran-doran/wiki/Vue-Custom-Plugin%EC%9D%84-%ED%86%B5%ED%95%B4-%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-API-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0/_edit#%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0)  
-[3. 개선점 생각해보기](https://github.com/woowacourse-teams/2020-doran-doran/wiki/Vue-Custom-Plugin%EC%9D%84-%ED%86%B5%ED%95%B4-%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-API-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0/_edit#%EB%81%9D)
+[1. 카카오 지도 API 사용하기](https://github.com/woowacourse-teams/2020-doran-doran/wiki/Vue-Custom-Plugin%EC%9D%84-%ED%86%B5%ED%95%B4-%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-API-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0/#%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-api-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)  
+[2. Vue Custom Plugin 도입하기](https://github.com/woowacourse-teams/2020-doran-doran/wiki/Vue-Custom-Plugin%EC%9D%84-%ED%86%B5%ED%95%B4-%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-API-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0/#%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0)  
+[3. 개선점 생각해보기](https://github.com/woowacourse-teams/2020-doran-doran/wiki/Vue-Custom-Plugin%EC%9D%84-%ED%86%B5%ED%95%B4-%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-API-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0/#%EB%81%9D)
 
 ## 카카오 지도 API 사용하기
 
