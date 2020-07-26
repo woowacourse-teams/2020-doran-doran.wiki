@@ -1,6 +1,7 @@
 [1.카카오 지도 API 사용하기](#카카오-지도-api-사용하기)  
 [2.Vue Custom Plugin 도입하기](#플러그인-도입하기)  
 [3.개선점 생각해보기](#끝)  
+[+ Plugin 사용법](https://github.com/woowacourse-teams/2020-doran-doran/wiki/KakaoMap-plugin-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 ## 카카오 지도 API 사용하기
 
