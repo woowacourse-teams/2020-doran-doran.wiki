@@ -5,6 +5,6 @@
 ## 🎡 개발
 * [Kakao Plugin 사용법](https://github.com/woowacourse-teams/2020-doran-doran/wiki/KakaoMap-plugin-%EC%82%AC%EC%9A%A9%EB%B2%95)
 * [Nginx를 이용한 배포](https://github.com/woowacourse-teams/2020-doran-doran/wiki/Nginx%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%B0%B0%ED%8F%AC)
-
+* [EC2 :left_right_arrow: IntelliJ](https://github.com/woowacourse-teams/2020-doran-doran/wiki/IntelliJ-%EC%97%90%EC%84%9C-EC2-Instance-%EB%B3%B4%EB%8A%94%EB%B2%95)
 ## 🎨 트러블슈팅
 * [JPA LazyInitializationException](https://github.com/woowacourse-teams/2020-doran-doran/wiki/JPA-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-LazyInitializationException-%EB%AC%B8%EC%A0%9C)
