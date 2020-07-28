@@ -9,5 +9,7 @@
 * [EC2-IntelliJ 연동](https://github.com/woowacourse-teams/2020-doran-doran/wiki/IntelliJ-%EC%97%90%EC%84%9C-EC2-Instance-%EB%B3%B4%EB%8A%94%EB%B2%95)
 * [HTTPS + NginX + SpringBoot](https://github.com/woowacourse-teams/2020-doran-doran/wiki/NginX,-SpringBoot-%EC%97%90-Https-%EB%B6%99%EC%9D%B4%EA%B8%B0)
 * [EC2에 젠킨스 설치하기](https://github.com/woowacourse-teams/2020-doran-doran/wiki/EC2%EC%97%90-Jenkins-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
+* [젠킨스 Publish Over SSH와 Github Webhook 설정](https://github.com/woowacourse-teams/2020-doran-doran/wiki/%EC%A0%A0%ED%82%A8%EC%8A%A4-Publish-Over-SSH%EC%99%80-Github-Webhook-%EC%84%A4%EC%A0%95)
+
 ## 🎨 트러블슈팅
 * [JPA LazyInitializationException](https://github.com/woowacourse-teams/2020-doran-doran/wiki/JPA-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-LazyInitializationException-%EB%AC%B8%EC%A0%9C)
