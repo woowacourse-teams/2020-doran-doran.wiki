@@ -22,4 +22,4 @@
 
 
 ## 🎨 트러블슈팅
-* [JPA LazyInitializationException](https://github.com/woowacourse-teams/2020-doran-doran/wiki/JPA-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-LazyInitializationException-%EB%AC%B8%EC%A0%9C)
+* [JPA 테스트 - LazyInitializationException](https://github.com/woowacourse-teams/2020-doran-doran/wiki/JPA-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-LazyInitializationException-%EB%AC%B8%EC%A0%9C)
