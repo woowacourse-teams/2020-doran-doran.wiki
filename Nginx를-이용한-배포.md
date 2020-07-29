@@ -10,7 +10,7 @@
 
 이렇게 오른쪽에서 서버에 올라간 파일들을 보고 바로 수정할 수 있다.
 
-자료는 오구가 정리한 [요놈](https://www.notion.so/ellysnote/EC2-IntelliJ-44daaa1d80d643b898c2ba61cfb94003)을 참고하자.
+자료는 오구가 정리한 [요놈](https://github.com/woowacourse-teams/2020-doran-doran/wiki/IntelliJ-%EC%97%90%EC%84%9C-EC2-Instance-%EB%B3%B4%EB%8A%94%EB%B2%95)을 참고하자.
 
 <br/>
 
