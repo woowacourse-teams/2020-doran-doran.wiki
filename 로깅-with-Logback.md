@@ -132,7 +132,7 @@ springProfile의 name이
 
    ec2의 서비스용 서버에 올라간 shell script `init_server.sh`를 확인해보자.
 
-   → jar file을 돌리는 부분에  `-Dspring.profiles.active=prod` 을 더해줬다
+   → 빌드하여 jar file을 만들어내는 스크립트에 `-Dspring.profiles.active=prod` 을 더해줬다
 
    빌드할 때 `profile`을 `prod`로 설정해주는 부분이다.
 
