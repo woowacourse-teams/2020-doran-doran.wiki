@@ -106,9 +106,9 @@ Logging이란, 서비스 동작의 상태를 파악하기 위해 로그를 작�
 
 이러한 appender은 class 설정을 통해 log가 어디에 출력될 지 결정한다. [참고](http://logback.qos.ch/manual/appenders.html)  
 종류가 여러가지 있는데, 이해를 돕기 위해 세 가지만 간단하게 소개한다.  
-	a) ch.qos.logback.core.ConsoleAppender : 로그 내용을 **콘솔**에 찍는다.  
-	b) ch.qos.logback.core.FileAppender : 로그 내용을 **파일**에 찍는다.  
-	c) ch.qos.logback.core.rolling.RollingFileAppender : FileAppender을 상속받음으로써, 파일에 찍는 것은 같지만 특정 조건이 충족되면 파일을 roll 해서 저장한다  
+	a) `ch.qos.logback.core.ConsoleAppender` : 로그 내용을 **콘솔**에 찍는다.  
+	b) `ch.qos.logback.core.FileAppender` : 로그 내용을 **파일**에 찍는다.  
+	c) `ch.qos.logback.core.rolling.RollingFileAppender` : FileAppender을 상속받음으로써, 파일에 찍는 것은 같지만 특정 조건이 충족되면 파일을 roll 해서 저장한다  
 
 
 ### B. 로깅에는 레벨이 존재한다.
@@ -125,8 +125,8 @@ Logging이란, 서비스 동작의 상태를 파악하기 위해 로그를 작�
 
 springProfile의 name이
 
-- `prod` 일 때에는 RollingFileAppender을 이용해 로그를 파일로 저장하도록 한다.
-- `!prod` 일 때에는 ConsoleAppender을 이용해 로그를 콘솔에 출력하도록 한다.
+- `prod` 일 때에는 `RollingFileAppender`을 이용해 로그를 파일로 저장하도록 한다.
+- `!prod` 일 때에는 `ConsoleAppender`을 이용해 로그를 콘솔에 출력하도록 한다.
 
 1. 배포 서버에 올라가면 `<springProfile name="prod">`  을 타게 된다
 
@@ -134,10 +134,10 @@ springProfile의 name이
 
    → jar file을 돌리는 부분에  `-Dspring.profiles.active=prod` 을 더해줬다
 
-   빌드할 때 profile을 prod로 설정해주는 부분이다.
+   빌드할 때 `profile`을 `prod`로 설정해주는 부분이다.
 
    ```bash
-   nohup java -jar **-Dspring.profiles.active=prod** /home/ubuntu/deploy/doran/doran-doran-0.0.1-SNAPSHOT.jar &
+   nohup java -jar -Dspring.profiles.active=prod /home/ubuntu/deploy/doran/doran-doran-0.0.1-SNAPSHOT.jar &
    ```
 
    ec2의 `init_server.sh` 의 위치:
