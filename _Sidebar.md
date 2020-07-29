@@ -20,6 +20,7 @@
 
 * [젠킨스 Publish Over SSH와 Github Webhook 설정](https://github.com/woowacourse-teams/2020-doran-doran/wiki/%EC%A0%A0%ED%82%A8%EC%8A%A4-Publish-Over-SSH%EC%99%80-Github-Webhook-%EC%84%A4%EC%A0%95)
 
+* [로깅 with Logback](https://github.com/woowacourse-teams/2020-doran-doran/wiki/%EB%A1%9C%EA%B9%85-with-Logback)
 
 ## 🎨 트러블슈팅
 * [JPA 테스트 시 LazyInitializationException 문제](https://github.com/woowacourse-teams/2020-doran-doran/wiki/JPA-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-LazyInitializationException-%EB%AC%B8%EC%A0%9C)
