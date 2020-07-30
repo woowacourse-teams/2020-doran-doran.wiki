@@ -14,7 +14,8 @@
 
 <br/>
 
-## 2. 현재 member가 없으므로 data.sql을 추가한다.
+## 2. data.sql을 추가한다.
+현재 member가 없으므로 mock member를 만들어둔다.
 
 `main/resources/data.sql` 을 추가한다.
 
@@ -80,7 +81,7 @@ sudo service nginx restart    //nginx 재시작 (config 파일 수정 후 필요
 
 이제 설치가 끝났다. `[EC2 인스턴스의 IPv4 퍼블릭 IP]`만 치고 들어가도
 
-![image](https://user-images.githubusercontent.com/19922698/88032519-04c93d00-cb79-11ea-82d4-5dfe516a37c3.png)
+![image](https://user-images.githubusercontent.com/19922698/88032519-04c93d00-cb79-11ea-82d4-5dfe516a37c3.png)## 
 
 이런 화면을 볼 수 있다!
 
