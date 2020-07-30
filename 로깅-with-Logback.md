@@ -152,7 +152,7 @@ springProfile의 name이
 
    `<property name="LOG_PARENT_PATH" value="./log"/>` 로 인하여
 
-   log 파일이 저장된 폴더는 서비스 서버 내 `doran` 디렉토리 안에 저장된다.
+   log 파일이 저장된 폴더는 서비스 서버 내 `doran` 디렉토리와 같은 레벨에 저장된다.
 
 2. `local`과 같이 `prod`가 아닌 곳에서 돌리게 되면  `<springProfile name="!prod">`  을 타게 된다
 
