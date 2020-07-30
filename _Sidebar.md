@@ -10,9 +10,9 @@
 
 * [Kakao Plugin 사용법](https://github.com/woowacourse-teams/2020-doran-doran/wiki/KakaoMap-plugin-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
-* [Nginx를 이용한 배포](https://github.com/woowacourse-teams/2020-doran-doran/wiki/Nginx%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%B0%B0%ED%8F%AC)
+* [NginX를 이용한 배포](https://github.com/woowacourse-teams/2020-doran-doran/wiki/Nginx%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%B0%B0%ED%8F%AC)
 
-* [EC2-IntelliJ 연동](https://github.com/woowacourse-teams/2020-doran-doran/wiki/IntelliJ-%EC%97%90%EC%84%9C-EC2-Instance-%EB%B3%B4%EB%8A%94%EB%B2%95)
+* [EC2-IntelliJ 연동하기](https://github.com/woowacourse-teams/2020-doran-doran/wiki/IntelliJ-%EC%97%90%EC%84%9C-EC2-Instance-%EB%B3%B4%EB%8A%94%EB%B2%95)
 
 * [HTTPS + NginX + SpringBoot](https://github.com/woowacourse-teams/2020-doran-doran/wiki/NginX,-SpringBoot-%EC%97%90-Https-%EB%B6%99%EC%9D%B4%EA%B8%B0)
 
