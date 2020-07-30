@@ -1,7 +1,5 @@
 현재 우리 팀은 2개의 EC2 인스턴스를 사용하고 있다.
-
-![image](https://user-images.githubusercontent.com/19922698/88683116-6e73b900-d12e-11ea-86c4-618922dc4b02.png)
-
+![image](https://user-images.githubusercontent.com/19922698/88917809-58d3d000-d2a3-11ea-8ade-19473a0ebee7.png)
 
 
 그래서 Github과 배포용 서버, 배포용 서버와 서비스용 서버를 연결할 Github Webhook과 Publish Over SSH 설정을 해보자.
