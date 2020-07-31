@@ -14,7 +14,7 @@
 
 * [EC2-IntelliJ 연동하기](https://github.com/woowacourse-teams/2020-doran-doran/wiki/IntelliJ-%EC%97%90%EC%84%9C-EC2-Instance-%EB%B3%B4%EB%8A%94%EB%B2%95)
 
-* [HTTPS + NginX + SpringBoot](https://github.com/woowacourse-teams/2020-doran-doran/wiki/NginX,-SpringBoot-%EC%97%90-Https-%EB%B6%99%EC%9D%B4%EA%B8%B0)
+* [HTTPS](https://github.com/woowacourse-teams/2020-doran-doran/wiki/NginX,-SpringBoot-%EC%97%90-Https-%EB%B6%99%EC%9D%B4%EA%B8%B0)
 
 * [EC2에 젠킨스 설치하기](https://github.com/woowacourse-teams/2020-doran-doran/wiki/EC2%EC%97%90-Jenkins-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
 
