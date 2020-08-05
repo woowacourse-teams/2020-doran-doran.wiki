@@ -60,9 +60,18 @@ could not initialize proxy...? no Session...? 🤯
 
 ➕ 한 가지 장점*?*이라면, 테스트 메소드에 @Transactional을 붙이면, 해당 테스트에서 건드린 영역에 대한 롤백을 자동으로 지원한다. (xxxRepository.deleteAll과 같은 수동적인 롤백 과정이 필요 없다.)
 
+
 <br/>
 
-### 해결 방법 3. JOIN FETCH로 테스트하기
+### 해결 방법 3. 테스트 대상 변경하기
+
+Post와 Comment를 분리해서 생각하는 것인데, Comment 생성에 관한 테스트이므로, 단순히 Comment가 생성되었는지만 확인하는 방법이다.
+
+![image](https://user-images.githubusercontent.com/19922698/88464167-8d3a3b80-cef3-11ea-8a98-bd134c4f60fb.png)
+
+<br/>
+
+### 해결 방법 4. JOIN FETCH로 테스트하기
 
 Post와 Comment를 한 번에 조회하는 것이 관건이므로, PostRepository에 아래와 같은 JOIN FETCH 쿼리를 추가해서 테스트를 통과시킬 수 있다.
 
@@ -72,10 +81,4 @@ Post와 Comment를 한 번에 조회하는 것이 관건이므로, PostRepositor
 
 단점은 테스트를 위한 쿼리문을 추가로 작성해야 한다는 점이다! *하지만 개인적으로 이 정도 비용은 감수해도 된다고 생각한다. 추후에 프로덕션 코드에서도 적용할 일이 있다면 더더욱!*
 
-<br/>
-
-### 해결 방법 4. 테스트 대상 변경하기
-
-Post와 Comment를 분리해서 생각하는 것인데, Comment 생성에 관한 테스트이므로, 단순히 Comment가 생성되었는지만 확인하는 방법이다.
-
-![image](https://user-images.githubusercontent.com/19922698/88464167-8d3a3b80-cef3-11ea-8a98-bd134c4f60fb.png)
+이상이다!
