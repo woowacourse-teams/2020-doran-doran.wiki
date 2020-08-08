@@ -43,3 +43,10 @@
 `Username: root`
 
 `Password: 비밀~`
+
+
+## IntelliJ Database 도 가능!
+
+![image](https://user-images.githubusercontent.com/7259103/89702658-70374b00-d97e-11ea-9527-c6580f26d573.png)
+
+![image](https://user-images.githubusercontent.com/7259103/89702651-657cb600-d97e-11ea-8f18-6a6519661ba2.png)
