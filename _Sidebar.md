@@ -22,5 +22,7 @@
 
 * [로깅 with Logback](https://github.com/woowacourse-teams/2020-doran-doran/wiki/%EB%A1%9C%EA%B9%85-with-Logback)
 
+* [SSH-DB](https://github.com/woowacourse-teams/2020-doran-doran/wiki/SSH-%ED%84%B0%EB%84%90%EB%A7%81%EC%9D%84-%ED%86%B5%ED%95%9C-DB-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
+
 ## 🎨 트러블슈팅
 * [JPA 테스트 시 LazyInitializationException 문제](https://github.com/woowacourse-teams/2020-doran-doran/wiki/JPA-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-LazyInitializationException-%EB%AC%B8%EC%A0%9C)
