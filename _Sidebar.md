@@ -26,3 +26,5 @@
 
 ## 🎨 트러블슈팅
 * [JPA 테스트 시 LazyInitializationException 문제](https://github.com/woowacourse-teams/2020-doran-doran/wiki/JPA-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C-LazyInitializationException-%EB%AC%B8%EC%A0%9C)
+
+* [여러 개의 컬렉션을 FetchJoin 시 성능 최적화](https://github.com/woowacourse-teams/2020-doran-doran/wiki/%EC%97%AC%EB%9F%AC-%EA%B0%9C%EC%9D%98-%EC%BB%AC%EB%A0%89%EC%85%98%EC%9D%84-FetchJoin-%EC%8B%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
