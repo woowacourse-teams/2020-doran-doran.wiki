@@ -63,7 +63,7 @@ export default {
 
 (1) 카카오 지도 API를 사용할 Map 컴포넌트가 추가될 때 script 태그를 동적으로 생성하고 `appendChild`를 통해 헤더에 추가하도록 했습니다.
 
-별도로 생성한 `secure` 폴더를 `.gitIgnore` 파일에 추가하고 `appkey.js`에서 export를 통해 `KAKAO_MAP_APP_KEY`를 사용할 수 있도록 했습니다.  
+별도로 생성한 `secure` 폴더를 `.gitignore` 파일에 추가하고 `appkey.js`에서 export를 통해 `KAKAO_MAP_APP_KEY`를 사용할 수 있도록 했습니다.  
 이제 APP KEY에 대한 최소한의 보안을 갖췄습니다.
 
 추가된 script 태그를 바탕으로 kakao 객체를 사용할 수 있을 것입니다.
